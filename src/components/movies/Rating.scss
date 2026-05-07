@@ -1,0 +1,213 @@
+@import '../../styles/variables.scss';
+
+.rating-section {
+  background: $surface;
+  border-radius: $border-radius-lg;
+  padding: $spacing-lg;
+  margin-top: $spacing-lg;
+
+  .rating-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-lg;
+    padding-bottom: $spacing-md;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    flex-wrap: wrap;
+    gap: $spacing-md;
+
+    .average-rating {
+      display: flex;
+      align-items: center;
+      gap: $spacing-md;
+      flex-wrap: wrap;
+
+      .label {
+        color: $text-secondary;
+      }
+
+      .value {
+        font-size: $font-size-xl;
+        font-weight: bold;
+        color: $primary-color;
+      }
+
+      .stars {
+        display: flex;
+        gap: 2px;
+        
+        .star {
+          font-size: $font-size-lg;
+          color: #555;
+          
+          &.filled {
+            color: $primary-color;
+          }
+        }
+      }
+    }
+
+    .rating-count {
+      color: $text-secondary;
+    }
+  }
+
+  .rate-btn {
+    width: 100%;
+    padding: $spacing-md;
+    background: $primary-color;
+    color: $background-dark;
+    border: none;
+    border-radius: $border-radius-md;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all $transition-normal;
+
+    &:hover {
+      background: $primary-dark;
+      transform: scale(1.02);
+    }
+  }
+
+  .rating-form {
+    .star-rating {
+      margin-bottom: $spacing-lg;
+
+      label {
+        display: block;
+        margin-bottom: $spacing-sm;
+        color: $text-secondary;
+      }
+
+      .stars-input {
+        display: flex;
+        gap: $spacing-sm;
+
+        .star-btn {
+          background: none;
+          border: none;
+          font-size: 32px;
+          cursor: pointer;
+          color: #555;
+          transition: all $transition-fast;
+
+          &.active {
+            color: $primary-color;
+          }
+
+          &:hover {
+            transform: scale(1.1);
+          }
+        }
+      }
+    }
+
+    .review-input {
+      width: 100%;
+      padding: $spacing-md;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: $border-radius-md;
+      color: $text-primary;
+      font-family: inherit;
+      resize: vertical;
+      margin-bottom: $spacing-md;
+
+      &:focus {
+        outline: none;
+        border-color: $primary-color;
+      }
+    }
+
+    .form-actions {
+      display: flex;
+      gap: $spacing-md;
+
+      .submit-btn,
+      .cancel-btn {
+        flex: 1;
+        padding: $spacing-md;
+        border: none;
+        border-radius: $border-radius-md;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      .submit-btn {
+        background: $primary-color;
+        color: $background-dark;
+
+        &:disabled {
+          opacity: 0.5;
+          cursor: not-allowed;
+        }
+      }
+
+      .cancel-btn {
+        background: #555;
+        color: white;
+      }
+    }
+  }
+
+  .user-ratings {
+    margin-top: $spacing-xl;
+
+    h4 {
+      margin-bottom: $spacing-md;
+      color: $text-primary;
+    }
+
+    .user-rating-item {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: $border-radius-md;
+      padding: $spacing-md;
+      margin-bottom: $spacing-md;
+
+      .rating-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: $spacing-sm;
+
+        .rating-stars-display {
+          display: flex;
+          gap: 2px;
+
+          .star {
+            font-size: $font-size-md;
+            color: #555;
+
+            &.filled {
+              color: $primary-color;
+            }
+          }
+        }
+
+        .delete-btn {
+          background: none;
+          border: none;
+          color: $error-color;
+          font-size: $font-size-xl;
+          cursor: pointer;
+          padding: 0 $spacing-sm;
+
+          &:hover {
+            opacity: 0.7;
+          }
+        }
+      }
+
+      .review-text {
+        color: $text-secondary;
+        margin-bottom: $spacing-sm;
+        line-height: 1.5;
+      }
+
+      .rating-date {
+        font-size: $font-size-xs;
+        color: #666;
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+@import '../../styles/variables.scss';
+
+.search-bar {
+  display: flex;
+  gap: $spacing-sm;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-input {
+  flex: 1;
+  padding: $spacing-md $spacing-lg;
+  font-size: $font-size-md;
+  border: none;
+  border-radius: $border-radius-md;
+  background: $surface;
+  color: $text-primary;
+  transition: all $transition-fast;
+
+  &:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px $primary-color;
+  }
+
+  &::placeholder {
+    color: $text-secondary;
+  }
+}
+
+.search-button {
+  padding: $spacing-md $spacing-xl;
+  background: $primary-color;
+  color: $background-dark;
+  border: none;
+  border-radius: $border-radius-md;
+  font-weight: bold;
+  transition: all $transition-normal;
+
+  &:hover {
+    background: $primary-dark;
+    transform: scale(1.02);
+  }
+}

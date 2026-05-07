@@ -1,0 +1,52 @@
+@import '../../styles/variables.scss';
+
+.movie-card {
+  text-decoration: none;
+  color: inherit;
+  background: $background-light;
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+  transition: all $transition-normal;
+  display: block;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    
+    .movie-title {
+      color: $primary-color;
+    }
+  }
+}
+
+.movie-poster {
+  width: 100%;
+  height: auto;
+  min-height: 280px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: $spacing-md;
+}
+
+.movie-title {
+  font-size: $font-size-md;
+  margin: 0 0 $spacing-sm 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: $text-primary;
+  transition: color $transition-fast;
+}
+
+.movie-rating {
+  font-size: $font-size-sm;
+  color: $primary-color;
+  margin-bottom: $spacing-xs;
+}
+
+.movie-year {
+  font-size: $font-size-xs;
+  color: $text-secondary;
+}

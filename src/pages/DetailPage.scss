@@ -1,0 +1,128 @@
+@import '../styles/variables.scss';
+
+.detail-page {
+  min-height: 100vh;
+  background: $background-dark;
+  padding: $spacing-lg;
+}
+
+.back-button {
+  background: $surface;
+  color: $text-primary;
+  border: none;
+  padding: $spacing-sm $spacing-lg;
+  border-radius: $border-radius-md;
+  cursor: pointer;
+  font-size: $font-size-md;
+  margin-bottom: $spacing-lg;
+  transition: all $transition-normal;
+
+  &:hover {
+    background: $surface-hover;
+    transform: translateX(-3px);
+  }
+}
+
+.movie-detail {
+  display: flex;
+  gap: $spacing-xl;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: $background-light;
+  border-radius: $border-radius-xl;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.detail-poster {
+  width: 300px;
+  height: auto;
+  object-fit: cover;
+}
+
+.detail-info {
+  flex: 1;
+  padding: $spacing-xl;
+
+  h1 {
+    font-size: $font-size-2xl;
+    margin-bottom: $spacing-sm;
+    color: $primary-color;
+  }
+}
+
+.tagline {
+  font-style: italic;
+  color: $text-secondary;
+  margin-bottom: $spacing-lg;
+}
+
+.detail-rating {
+  margin-bottom: $spacing-md;
+
+  .rating-label {
+    font-size: $font-size-xl;
+    font-weight: bold;
+    color: $primary-color;
+  }
+
+  .vote-count {
+    color: $text-secondary;
+    margin-left: $spacing-sm;
+  }
+}
+
+.detail-meta {
+  display: flex;
+  gap: $spacing-lg;
+  margin-bottom: $spacing-md;
+  color: $text-secondary;
+}
+
+.detail-genres {
+  display: flex;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-xl;
+  flex-wrap: wrap;
+}
+
+.genre-badge {
+  background: $surface;
+  padding: $spacing-xs $spacing-md;
+  border-radius: $border-radius-lg;
+  font-size: $font-size-sm;
+  color: $primary-color;
+}
+
+.detail-overview {
+  h3 {
+    margin-bottom: $spacing-md;
+    color: $primary-color;
+  }
+
+  p {
+    line-height: 1.6;
+    color: $text-secondary;
+  }
+}
+
+@media (max-width: $breakpoint-tablet) {
+  .movie-detail {
+    flex-direction: column;
+  }
+
+  .detail-poster {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+  }
+
+  .detail-info h1 {
+    font-size: $font-size-xl;
+  }
+
+  .detail-meta {
+    flex-direction: column;
+    gap: $spacing-sm;
+  }
+}

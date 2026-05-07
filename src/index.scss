@@ -1,0 +1,152 @@
+@import './styles/variables.scss';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-family-base;
+  background: $background-dark;
+  color: $text-primary;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: $spacing-3xl;
+  font-size: $font-size-lg;
+}
+
+.error {
+  color: $error-color;
+}
+
+// Dark mode (default)
+body.dark-mode {
+  background: $background-dark;
+  color: $text-primary;
+}
+
+// Light mode
+body.light-mode {
+  background: #f5f5f5;
+  color: #333;
+
+  .header {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    
+    .logo {
+      color: $primary-color;
+    }
+  }
+
+  .movie-card {
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    
+    .movie-title {
+      color: #333 !important;
+    }
+    
+    .movie-year {
+      color: #666;
+    }
+  }
+
+  .movie-detail {
+    background: white;
+  }
+
+  .detail-info {
+    color: #333;
+
+    h1 {
+      color: $primary-color;
+    }
+
+    .tagline {
+      color: #666;
+    }
+
+    .detail-meta {
+      color: #666;
+    }
+
+    .detail-overview p {
+      color: #444;
+    }
+  }
+
+  .rating-section {
+    background: #f0f0f0;
+    
+    .rating-stats .label,
+    .rating-count {
+      color: #666;
+    }
+    
+    .user-ratings h4 {
+      color: #333;
+    }
+    
+    .user-rating-item .review-text {
+      color: #555;
+    }
+  }
+
+  .search-input {
+    background: white;
+    color: #333;
+    border: 1px solid #ddd;
+    
+    &::placeholder {
+      color: #999;
+    }
+  }
+
+  .hero-title, 
+  .hero-subtitle {
+    color: white;
+  }
+  
+  .hero-subtitle {
+    color: #ccc;
+  }
+
+  .search-title {
+    color: #333;
+  }
+
+  .no-results,
+  .suggestion {
+    color: #666;
+  }
+
+  .genre-badge {
+    background: #e0e0e0;
+    color: $primary-dark;
+  }
+
+  .detail-genres .genre-badge {
+    background: #e0e0e0;
+    color: $primary-dark;
+  }
+}
